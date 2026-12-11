@@ -32,6 +32,6 @@
   "dependencies": {
     "isomorphic-fetch": "3.0.0",
     "webpack": "5.113.0",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   }
 }
