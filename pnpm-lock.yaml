@@ -22,8 +22,8 @@ importers:
         specifier: 0.28.1
         version: 0.28.1
       prettier:
-        specifier: 3.9.4
-        version: 3.9.4
+        specifier: 3.10.3
+        version: 3.10.3
 
 packages:
 
@@ -450,8 +450,8 @@ packages:
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
-  prettier@3.9.4:
-    resolution: {integrity: sha512-yWG/o/4oJfo036EKAfK6ACAoDOfHeRHx4tuxkfBZiauURiaSmYwlpOr5LQqKtIkRD2z1PLteme2WoxEnj4tHTg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -901,7 +901,7 @@ snapshots:
 
   picocolors@1.1.1: {}
 
-  prettier@3.9.4: {}
+  prettier@3.10.3: {}
 
   require-from-string@2.0.2: {}
 
